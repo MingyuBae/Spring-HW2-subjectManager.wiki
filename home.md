@@ -3,7 +3,7 @@ SubjectManager는 이수 교과목을 학기별, 이수 구분별로 조회할 �
 
 DBMS 연결 설정 수정은 */src/main/webapp/WEB-INF/prop/jdbc.properties* 파일을 수정하시면 됩니다.
 
-프로젝트에서 사용하는 데이터는 [/SQL/subjectManager_DB_DUMP.sql](https://github.com/MingyuBae/Spring-HW2-subjectManager/blob/master/SQL/subjectManager_DB_DUMP.sql)에서 받으실 수 있습니다.
+프로젝트에서 사용하는 MySQL 데이터는 [/SQL/subjectManager_DB_DUMP.sql](https://github.com/MingyuBae/Spring-HW2-subjectManager/blob/master/SQL/subjectManager_DB_DUMP.sql) 입니다.
 
 * 사용 언어 및 라이브러리: Java, Spring 4, mysql-connector-java, hivernate-validator, JSP, JSTL
 * 빌드 스크립트: Maven
