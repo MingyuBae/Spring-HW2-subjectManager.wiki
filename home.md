@@ -5,7 +5,7 @@ DBMS 연결 설정 수정은 */src/main/webapp/WEB-INF/prop/jdbc.properties* 파
 
 프로젝트에서 사용하는 MySQL 데이터는 [/SQL/subjectManager_DB_DUMP.sql](https://github.com/MingyuBae/Spring-HW2-subjectManager/blob/master/SQL/subjectManager_DB_DUMP.sql) 입니다.
 
-* 사용 언어 및 라이브러리: Java, Spring 4, mysql-connector-java, hivernate-validator, JSP, JSTL
+* 사용 언어 및 라이브러리: Java, Spring 4, mysql-connector-java, hibernate-validator, JSP, JSTL
 * 빌드 스크립트: Maven
 * 개발 환경: Windows 10, STS 3.7.3 (Eclipse Mars.2), JDK 1.8.0, Tomcat 8.5, MySQL 5.7.16
 
